@@ -35,6 +35,8 @@ For v16, use `--branch version-16` in the first command. For an existing install
 
 4. Choose the **Payout Basis** that matches your payment run. **Net Pay** is the default. **Rounded Total** uses the saved rounded amount on each Salary Slip and requires rounded totals to be enabled in Payroll Settings.
 5. Under **Variable Pay Mappings**, map the Salary Components that your payroll treats as variable to the bank's EVP categories. For example, map your overtime earning to **Overtime Allowance** and your bonus earning to **Other Allowances**. Use **One-off Additional Salary Only** when the variable portion is the increase from a non-recurring Additional Salary on an otherwise fixed component. Unmapped eligible pay falls into fixed pay. Deductions reduce fixed pay first. If they exceed fixed pay, the remaining payout is allocated across the positive variable amounts proportionally, to the cent.
+   When the SIF includes an EVP row, columns D–J contain Housing Allowance, Conveyance Allowance, Medical Allowance, Annual Passage Allowance, Overtime Allowance, Other Allowances, and Leave Encashment, in that order. Enter the mapping rows in any order.
+
 6. Select **Enable SIF Export** and save. Create a separate settings record for each WPS company.
 
 ### Existing Craft HR sites
