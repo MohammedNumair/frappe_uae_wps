@@ -39,12 +39,6 @@ For v16, use `--branch version-16` in the first command. For an existing install
 
 6. Select **Enable SIF Export** and save. Create a separate settings record for each WPS company.
 
-### Existing Craft HR sites
-
-Copy the Company **Employer MOL ID** (`unique_id`) and **Employer Bank Routing Code** (`bank_code`) into the new Company fields. Copy the Employee **Employee Unique ID** (`unique_id`) and **Employee Bank Routing Code** (`agent_id`) into the new Employee fields. Use **Data Import** for bulk updates and preserve identifier columns as text so leading zeros survive. Check the destination fallback if your Employee has both an IBAN and a Bank Account No. Recreate the WPS variable-pay mappings from Craft HR Settings for each company.
-
-The standalone app uses its own fields and export action. On a site that still runs Craft HR, use **Download UAE WPS SIF** for the standalone export.
-
 ## Export payroll
 
 1. Submit the **Payroll Entry** in AED. Create and submit its **Salary Slips**.
