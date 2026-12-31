@@ -75,7 +75,8 @@
   {
    "fieldname": "variable_section",
    "label": "Variable Pay",
-   "fieldtype": "Section Break"
+   "fieldtype": "Section Break",
+   "description": "EVP amounts follow the fixed SIF column order. D — Housing Allowance, E — Conveyance Allowance, F — Medical Allowance, G — Annual Passage Allowance, H — Overtime Allowance, I — Other Allowances, J — Leave Encashment. You can enter mapping rows in any order."
   },
   {
    "fieldname": "variable_pay_mappings",
