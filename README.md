@@ -14,13 +14,13 @@ Use the branch that matches the major version of **Frappe Framework, ERPNext, an
 Run from the bench directory. Replace `your-site` with your site name and use a GitHub login with access to the repository.
 
 ```sh
-bench get-app --branch version-15 https://github.com/MohammedNumair/frappe_uae_wps.git
+bench get-app --branch version-16 https://github.com/MohammedNumair/frappe_uae_wps.git
 bench --site your-site install-app frappe_uae_wps
 bench --site your-site migrate
 bench restart
 ```
 
-For v16, use `--branch version-16` in the first command. For an existing install, switch the app to the matching branch as part of your bench upgrade and migrate the site.
+For v15, use `--branch version-15` in the first command. For an existing install, switch the app to the matching branch as part of your bench upgrade and migrate the site.
 
 ## Configure in Desk
 
