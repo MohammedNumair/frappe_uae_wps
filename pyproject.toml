@@ -7,6 +7,7 @@ name = "frappe_uae_wps"
 authors = [{name = "MohammedNumair"}]
 description = "UAE Wages Protection System salary file export for Frappe HR"
 readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.11"
 dynamic = ["version"]
 dependencies = []

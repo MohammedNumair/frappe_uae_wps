@@ -30,3 +30,15 @@ EVP columns D–J contain Housing Allowance, Conveyance Allowance, Medical Allow
 3. Reconcile the employee count and total payout before uploading the `.SIF` to your WPS agent's portal.
 
 [UAE Standard format guide](https://www.emiratesislamic.ae/-/media/ei/pdfs/Business-Online/Salary-and-utility-payments/EI_businessONLINE_Salary_WPS_File_Creation_User_Guide.pdf) · [ADCB PROCash format guide](https://www.adcb.com/en/multimedia/pdfs/2026/september/wps-file-creation-guide-en.pdf) · [ADCB EVP guide](https://www.adcb.com/en/multimedia/pdfs/2026/september/wps-file-creation-with-evp-en.pdf)
+
+## Contributing
+
+1. Select **Fork** on GitHub and clone your fork locally.
+2. Create a branch from `version-15` or `version-16`, depending on the Frappe version your change targets.
+3. Make your changes and run `python -m unittest discover -s tests` from the repository root. For changes to payroll exports or configuration, also test on a development site using sample payroll data.
+4. Commit your changes and push your branch to your fork.
+5. Open a pull request on GitHub. Set the base to the matching branch in `MohammedNumair/frappe_uae_wps` and the compare branch to your fork's branch. Describe what changed, how you tested it, and link any related issue.
+
+## License
+
+Frappe UAE WPS is released under the [MIT License](LICENSE).

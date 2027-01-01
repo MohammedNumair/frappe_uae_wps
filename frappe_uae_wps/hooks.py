@@ -3,6 +3,7 @@ app_title = "Frappe UAE WPS"
 app_publisher = "MohammedNumair"
 app_description = "UAE Wages Protection System salary file export for Frappe HR"
 app_email = "mohammednumair907@gmail.com"
+app_license = "MIT"
 
 required_apps = ["frappe/erpnext", "frappe/hrms"]
 
